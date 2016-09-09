@@ -49,3 +49,24 @@ You can also adjust the behavior of the import by enabling or disabling the foll
 * **Select sites** - choose the sites to which the imported users and roles will be assigned. 
 
 **Note**: If you do not choose a site in this step, the rest of the wizard will leave out steps related to the import of roles (groups). This happens because it is currently not possible to import roles from AD into Kentico as global objects and they must be assigned to a specific site.
+
+### Step 5 – Field mapping
+Define the user name and role name format and bind AD user properties to Kentico user properties:
+
+* **User name format** - choose one of the three possible formats:
+  * Domain\SAM (e.g., intranet\joe)
+  * SAM account name (e.g., joe)
+  * UPN (joe@intranet.mycompany.com)
+* **Configure new users as Kentico editors** - select to grant the imported users the Editor privilege level.
+* **Target/Source** - you can choose how attributes from the AD users (Source) will be mapped to the fields of Kentico users (_CMS_User_ columns).
+* **Show all attributes** - allows all attributes from your AD schema to be selected as a _Source_, including custom attributes.
+  * Note: You can import attributes of any data type, but their values are always imported to _Target_ as string.
+
+* **Role display name format**:
+  * Domain\SAM (intranet\DB Admins)
+  * SAM (DB Admins)
+* **Role code name format**:
+  * Domain\SAM (intranet\DB Admins)
+  * SAM (DB Admins)
+  * Guid (16-byte number)
+* **Import description** - indicates if role descriptions are imported from AD.
