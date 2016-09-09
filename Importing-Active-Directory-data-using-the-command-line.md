@@ -9,11 +9,11 @@ To perform the actual import:
   * You can specify either an absolute or relative path.
   * Make sure that you use proper quotation when entering an absolute path containing special characters (e.g., blank spaces).
 
-    ADImport /profile my_profile.xml
-    
-    ADImport /profile "C:\Temp\AD Import\my_profile.xml"
+         ADImport /profile my_profile.xml
+         ADImport /profile "C:\Temp\AD Import\my_profile.xml"
 
 After executing the command, the utility imports users or groups from Active Directory to your Kentico instance based on the settings of the specified import profile.
 
 You can also launch the utility with the **-h** parameter to display help on using the utility from the command line:
-    ADImport -h
+
+         ADImport -h
