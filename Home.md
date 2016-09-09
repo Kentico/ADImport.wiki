@@ -1,5 +1,7 @@
 The Kentico Active Directory Import Utility is a standalone application that allows you to import users and groups (roles) from Active Directory (AD) into a Kentico database. The application also provides a way to update already imported users and roles to synchronize them with their current status in the Active Directory domain.
 
+[Download the latest release](https://github.com/Kentico/ADImport/releases/latest).
+
 ### What can it do?
 
 * Import users from AD into Kentico.
