@@ -9,7 +9,7 @@ To launch the utility, run the **ADImport.exe** file located in the **bin** fold
 
 Choose if you want to create a new import profile or use an existing XML profile. If you select an existing profile, values will be pre-filled in the following steps based on the profile settings.
 
-## Step 2 – Kentico DB Setup
+### Step 2 – Kentico DB Setup
 
 Specify the target Kentico database, where the users and roles will be imported:
 
@@ -33,17 +33,17 @@ We recommend testing the specified connection by clicking **Test connection**.
 Configure the general settings of the import process:
 
 * Import users/groups - determines which users or groups (roles) the wizard preselects in Step 6:
-..* **All** - the wizard preselects all users or groups.
-..* **Only selected** - when using an existing import profile, the wizard uses the selection stored in the profile. Otherwise the preselection is empty.
-..* **Update selected and import all new** - same as Only selected, but also selects all new users or groups.
+  * **All** - the wizard preselects all users or groups.
+  * **Only selected** - when using an existing import profile, the wizard uses the selection stored in the profile. Otherwise the preselection is empty.
+  * **Update selected and import all new** - same as Only selected, but also selects all new users or groups.
 
 You can also adjust the behavior of the import by enabling or disabling the following options:
 * **Import new users only from selected groups** - if enabled, only those new users who belong to at least one role (group) selected in Step 6 or 8 of the wizard will be imported.
 * **Import all users from selected groups and ignore other users** - if enabled, the import automatically selects all users belonging to the selected groups, regardless of the user selection options.
 * **Update data of existing users and roles** - if enabled, properties of users and roles already imported from AD will be updated in Kentico based on the current values in AD. The update does not change the unique identifiers (GUIDs) of objects.
 * **Delete users and roles that do not exist in the Active Directory** - if enabled, the utility deletes users and roles in Kentico marked with the is domain flag whose unique identifier (GUID) does not match the identifier of an object in AD. The deletion occurs before the start of the import process and can affect the following types of users and roles:
-..* Objects manually created in Kentico and marked as is domain
-..* Objects previously imported from AD that were since then deleted on the source server
+  * Objects manually created in Kentico and marked as is domain
+  * Objects previously imported from AD that were since then deleted on the source server
 * **Update roles for existing Active Directory users** - if enabled, the import updates the user-role relationships of existing Kentico users who were previously imported from AD (based on the current membership status in AD).
 * **Log import process to file** - if enabled, you can specify a file where the tool stores the import log.
 * **Select sites** - choose the sites to which the imported users and roles will be assigned. 
