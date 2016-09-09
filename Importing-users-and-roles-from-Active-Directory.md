@@ -1,4 +1,4 @@
-This page describes how to import users and roles from Active Directory into Kentico using the wizard interface of the Kentico Active Import Utility.
+This page describes how to import users and roles from Active Directory into Kentico using the wizard interface of the Kentico AD Import Utility.
 
 ## Launching the AD Import Utility
 
