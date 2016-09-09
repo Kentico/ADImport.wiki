@@ -35,14 +35,14 @@ Configure the general settings of the import process:
 * Import users/groups - determines which users or groups (roles) the wizard preselects in Step 6:
   * **All** - the wizard preselects all users or groups.
   * **Only selected** - when using an existing import profile, the wizard uses the selection stored in the profile. Otherwise the preselection is empty.
-  * **Update selected and import all new** - same as Only selected, but also selects all new users or groups.
+  * **Update selected and import all new** - same as _Only selected_, but also selects all new users or groups.
 
 You can also adjust the behavior of the import by enabling or disabling the following options:
 * **Import new users only from selected groups** - if enabled, only those new users who belong to at least one role (group) selected in Step 6 or 8 of the wizard will be imported.
 * **Import all users from selected groups and ignore other users** - if enabled, the import automatically selects all users belonging to the selected groups, regardless of the user selection options.
 * **Update data of existing users and roles** - if enabled, properties of users and roles already imported from AD will be updated in Kentico based on the current values in AD. The update does not change the unique identifiers (GUIDs) of objects.
-* **Delete users and roles that do not exist in the Active Directory** - if enabled, the utility deletes users and roles in Kentico marked with the is domain flag whose unique identifier (GUID) does not match the identifier of an object in AD. The deletion occurs before the start of the import process and can affect the following types of users and roles:
-  * Objects manually created in Kentico and marked as is domain
+* **Delete users and roles that do not exist in the Active Directory** - if enabled, the utility deletes users and roles in Kentico marked with the _is domain_ flag whose unique identifier (GUID) does not match the identifier of an object in AD. The deletion occurs before the start of the import process and can affect the following types of users and roles:
+  * Objects manually created in Kentico and marked as _is domain_
   * Objects previously imported from AD that were since then deleted on the source server
 * **Update roles for existing Active Directory users** - if enabled, the import updates the user-role relationships of existing Kentico users who were previously imported from AD (based on the current membership status in AD).
 * **Log import process to file** - if enabled, you can specify a file where the tool stores the import log.
@@ -70,3 +70,40 @@ Define the user name and role name format and bind AD user properties to Kentico
   * SAM (DB Admins)
   * Guid (16-byte number)
 * **Import description** - indicates if role descriptions are imported from AD.
+
+### Step 6 – Select users & groups to be imported
+
+Select the roles and users that will be imported. It is possible to adjust the settings made here in the following two steps.
+
+On the left, you can see all groups (roles) found on the source server. If you select a group, its members are displayed in the list on the right. You can define which users and roles will be imported using the appropriate check boxes.
+
+By right-clicking a group, you can perform the following actions:
+
+* **Select all** - selects all child groups directly under the selected group.
+* **Select all recursively** - selects all child groups under the selected group until the last level.
+* **Deselect all** - selects all groups directly under the selected group.
+* **Deselect all recursively** - selects all group under the selected group until the last level.
+
+All users in a group or all groups can be selected or deselected by clicking **Select all** or **Deselect all**.
+
+### Step 7 – Adjust users to be imported
+
+Adjust the users to be imported using the check boxes. Users are selected according to the settings made in the previous step. You can filter the listed users by _Display name_ and _User name_.
+
+### Step 8 – Adjust groups to be imported
+
+Adjust the groups (roles) to be imported using the check boxes. You can filter the listed groups by _Group name_ using the filter above the list.
+
+### Step 9 – Assign to roles
+
+Select the Kentico roles to which the imported users will be assigned. If you are importing to multiple sites, first choose the site whose roles should be displayed using the **Site** selector.
+
+### Step 10 – Finalize
+
+You have configured your import profile.
+
+You can now execute the import immediately, save the profile into a file or perform both of these actions (select the **Import now** and **Save import profile to file** check boxes respectively).
+
+### Step 11 – Import log
+
+The last step displays an import log, showing the progress of the import process. When the import finishes, click **Finish** to close the wizard.
