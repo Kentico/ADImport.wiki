@@ -23,8 +23,8 @@ The Kentico Active Directory Import Utility is a standalone application that all
 ## How to import AD data
 You can use the utility to import Active Directory data in one of two ways:
 
-* Using the wizard - a step-by-step user interface. Also necessary to create an import profile for the command line mode.
-* Using the command line - may be useful if you want to schedule AD import to be performed on a regular basis.
+* [Using the wizard](https://github.com/Kentico/ADImport/wiki/Importing-users-and-roles-from-Active-Directory) - a step-by-step user interface. Also necessary to create an import profile for the command line mode.
+* [Using the command line](https://github.com/Kentico/ADImport/wiki/Importing-Active-Directory-data-using-the-command-line) - may be useful if you want to schedule AD import to be performed on a regular basis.
 
 ## How to recognize imported users and roles in Kentico
 
