@@ -107,3 +107,5 @@ You can now execute the import immediately, save the profile into a file or perf
 ### Step 11 – Import log
 
 The last step displays an import log, showing the progress of the import process. When the import finishes, click **Finish** to close the wizard.
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/ADImport/wiki/Importing-users-and-roles-from-Active-Directory?pixel)
