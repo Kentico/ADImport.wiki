@@ -18,3 +18,5 @@ After executing the command, the utility imports users or groups from Active Dir
 You can also launch the utility with the **-h** parameter to display help on using the utility from the command line:
 
 `ADImport -h`
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/ADImport/wiki/Importing-Active-Directory-data-using-the-command-line?pixel)
