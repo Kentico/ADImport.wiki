@@ -36,3 +36,5 @@ These flags reflect the values of the following columns in the corresponding dat
 
 * CMS_User -> UserIsDomain
 * CMS_Role -> RoleIsDomain
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/ADImport/wiki/Home?pixel)
