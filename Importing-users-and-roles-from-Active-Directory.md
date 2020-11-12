@@ -1,4 +1,4 @@
-This page describes how to import users and roles from Active Directory into Kentico using the wizard interface of the Kentico AD Import Utility.
+This page describes how to import users and roles from Active Directory into Kentico Xperience using the wizard interface of the Kentico Xperience AD Import Utility.
 
 ## Launching the AD Import Utility
 
@@ -9,15 +9,15 @@ To launch the utility, run the **ADImport.exe** file located in the **bin** fold
 
 Choose if you want to create a new import profile or use an existing XML profile. If you select an existing profile, values will be pre-filled in the following steps based on the profile settings.
 
-### Step 2 – Kentico DB Setup
+### Step 2 – Kentico Xperience DB Setup
 
-Specify the target Kentico database, where the users and roles will be imported:
+Specify the target Xperience database, where the users and roles will be imported:
 
 * **SQL Server name or IP address** - name or IP address of the server where the target database is stored.
 * **Use integrated Windows authentication** - choose if you want to log on to the server using Windows authentication.
 * **Use SQL Server account** - choose if you want to log on to the server using credentials filled in the fields below.
 
-Click **Establish connection** and enter the **Database name** of the target Kentico database.
+Click **Establish connection** and enter the **Database name** of the target Xperience database.
 
 ### Step 3 – Active directory connection
 
@@ -40,25 +40,25 @@ Configure the general settings of the import process:
 You can also adjust the behavior of the import by enabling or disabling the following options:
 * **Import new users only from selected groups** - if enabled, only those new users who belong to at least one role (group) selected in Step 6 or 8 of the wizard will be imported.
 * **Import all users from selected groups and ignore other users** - if enabled, the import automatically selects all users belonging to the selected groups, regardless of the user selection options.
-* **Update data of existing users and roles** - if enabled, properties of users and roles already imported from AD will be updated in Kentico based on the current values in AD. The update does not change the unique identifiers (GUIDs) of objects.
-* **Delete users and roles that do not exist in the Active Directory** - if enabled, the utility deletes users and roles in Kentico marked with the _is domain_ flag whose unique identifier (GUID) does not match the identifier of an object in AD. The deletion occurs before the start of the import process and can affect the following types of users and roles:
-  * Objects manually created in Kentico and marked as _is domain_
+* **Update data of existing users and roles** - if enabled, properties of users and roles already imported from AD will be updated in Xperience based on the current values in AD. The update does not change the unique identifiers (GUIDs) of objects.
+* **Delete users and roles that do not exist in the Active Directory** - if enabled, the utility deletes users and roles in Xperience marked with the _is domain_ flag whose unique identifier (GUID) does not match the identifier of an object in AD. The deletion occurs before the start of the import process and can affect the following types of users and roles:
+  * Objects manually created in Xperience and marked as _is domain_
   * Objects previously imported from AD that were since then deleted on the source server
-* **Update roles for existing Active Directory users** - if enabled, the import updates the user-role relationships of existing Kentico users who were previously imported from AD (based on the current membership status in AD).
+* **Update roles for existing Active Directory users** - if enabled, the import updates the user-role relationships of existing Xperience users who were previously imported from AD (based on the current membership status in AD).
 * **Log import process to file** - if enabled, you can specify a file where the tool stores the import log.
 * **Select sites** - choose the sites to which the imported users and roles will be assigned. 
 
-**Note**: If you do not choose a site in this step, the rest of the wizard will leave out steps related to the import of roles (groups). This happens because it is currently not possible to import roles from AD into Kentico as global objects and they must be assigned to a specific site.
+**Note**: If you do not choose a site in this step, the rest of the wizard will leave out steps related to the import of roles (groups). This happens because it is currently not possible to import roles from AD into Xperience as global objects and they must be assigned to a specific site.
 
 ### Step 5 – Field mapping
-Define the user name and role name format and bind AD user properties to Kentico user properties:
+Define the user name and role name format and bind AD user properties to Xperience user properties:
 
 * **User name format** - choose one of the three possible formats:
   * Domain\SAM (e.g., intranet\joe)
   * SAM account name (e.g., joe)
   * UPN (joe@intranet.mycompany.com)
-* **Configure new users as Kentico editors** - select to grant the imported users the Editor privilege level.
-* **Target/Source** - you can choose how attributes from the AD users (Source) will be mapped to the fields of Kentico users (_CMS_User_ columns).
+* **Configure new users as Xperience editors** - select to grant the imported users the Editor privilege level.
+* **Target/Source** - you can choose how attributes from the AD users (Source) will be mapped to the fields of Xperience users (_CMS_User_ columns).
 * **Show all attributes** - allows all attributes from your AD schema to be selected as a _Source_, including custom attributes.
   * Note: You can import attributes of any data type, but their values are always imported to _Target_ as string.
 
@@ -96,7 +96,7 @@ Adjust the groups (roles) to be imported using the check boxes. You can filter t
 
 ### Step 9 – Assign to roles
 
-Select the Kentico roles to which the imported users will be assigned. If you are importing to multiple sites, first choose the site whose roles should be displayed using the **Site** selector.
+Select the Xperience roles to which the imported users will be assigned. If you are importing to multiple sites, first choose the site whose roles should be displayed using the **Site** selector.
 
 ### Step 10 – Finalize
 
